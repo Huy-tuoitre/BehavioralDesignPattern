@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="java-collection-utils (2)">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/AdapterPattern/java-adapter-collection/src/com/codegym/java-collection-utils/java-collection-utils.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

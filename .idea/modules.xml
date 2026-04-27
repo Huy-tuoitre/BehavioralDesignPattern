@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/AdapterPattern/AdapterPattern.iml" filepath="$PROJECT_DIR$/AdapterPattern/AdapterPattern.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DeployAdapter/DeployAdapter.iml" filepath="$PROJECT_DIR$/DeployAdapter/DeployAdapter.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DeployFacade/DeployFacade.iml" filepath="$PROJECT_DIR$/DeployFacade/DeployFacade.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DeployProxy/DeployProxy.iml" filepath="$PROJECT_DIR$/DeployProxy/DeployProxy.iml" />
+      <module fileurl="file://$PROJECT_DIR$/FacadePattern/FacadePattern.iml" filepath="$PROJECT_DIR$/FacadePattern/FacadePattern.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ProxyPattern/ProxyPattern.iml" filepath="$PROJECT_DIR$/ProxyPattern/ProxyPattern.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StructuralDesignPattern.iml" filepath="$PROJECT_DIR$/StructuralDesignPattern.iml" />
+    </modules>
+  </component>
+</project>

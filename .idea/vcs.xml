@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$/.." vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/AdapterPattern/java-adapter-collection" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/AdapterPattern/java-adapter-collection/src/com/codegym/java-collection-utils" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/FacadePattern/apj-random-facade-pattern" vcs="Git" />
+  </component>
+</project>
